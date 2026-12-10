@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapSurface – Concept prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="notice">Concept prototype · Independent design study · Not an official Logitech product or store</div>
+<div class="utility"><a href="#tour">Features</a><a href="#specs">Specs</a><a href="#product">Support</a></div>
+<header>
+  <nav class="nav">
+    <a class="brand" href="#">concept studio</a>
+    <ul>
+      <li><a href="#product">Product</a></li>
+      <li><a href="#tour">Features</a></li>
+      <li><a href="#specs">Specs</a></li>
+    </ul>
+    <div class="tools">
+      <input class="search" type="search" placeholder="Search" aria-label="Search">
+      <div class="basket">Basket <span id="count">0</span></div>
+    </div>
+  </nav>
+</header>
+
+<div class="crumbs">Concept <span>›</span> Desk controllers <span>›</span> SnapSurface</div>
+
+<main>
+  <section class="hero" id="product">
+    <div>
+      <div class="viewer-card">
+        <span class="badge">New</span>
+        <button class="fav" id="fav" aria-label="Save to wishlist" aria-pressed="false">♡</button>
+        <model-viewer id="mv" poster="poster.png" alt="SnapSurface 3D model" camera-controls touch-action="pan-y"
+          tone-mapping="neutral" shadow-intensity="1.5" exposure="1" interaction-prompt="none"
+          camera-orbit="0deg 58deg 78%" ar ar-modes="scene-viewer quick-look">
+          <button class="Hotspot label-left" slot="hotspot-1" data-anim="voice" data-surface="8 0 747 748 749 0.333 0.333 0.334" data-visibility-attribute="visible" aria-label="Play Voice activation animation">
+            <div class="HotspotAnnotation">Voice activation</div>
+          </button>
+          <button class="Hotspot" slot="hotspot-2" data-anim="scroll" data-surface="7 0 1089 1090 1091 0.333 0.333 0.334" data-visibility-attribute="visible" aria-label="Play Scroll wheel animation">
+            <div class="HotspotAnnotation">Scroll wheel</div>
+          </button>
+          <button class="Hotspot" slot="hotspot-3" data-anim="brightness" data-surface="2 0 1137 1138 1139 0.333 0.333 0.334" data-visibility-attribute="visible" aria-label="Play Brightness control animation">
+            <div class="HotspotAnnotation">Brightness control</div>
+          </button>
+        </model-viewer>
+        <div class="controls" role="toolbar" aria-label="Model controls">
+          <div class="ctrl-group">
+            <span class="ctrl-label">Hotspots</span>
+            <div class="seg">
+              <button data-hotspots="show" class="on" aria-pressed="true">Show</button>
+              <button data-hotspots="hide" aria-pressed="false">Hide</button>
+            </div>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">View</span>
+            <div class="seg">
+              <button data-view="top" aria-pressed="false">Top</button>
+              <button data-view="side" aria-pressed="false">Side</button>
+              <button data-view="front" class="on" aria-pressed="true">Front</button>
+            </div>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">Animations</span>
+            <div class="seg">
+              <button data-play="voice">Voice</button>
+              <button data-play="scroll">Scroll</button>
+              <button data-play="brightness">Brightness</button>
+              <button data-play="all">Play all</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="details">
+      <p class="series">Desk Series</p>
+      <h1>SnapSurface</h1>
+      <p class="sub">Voice, scroll and brightness in one compact controller</p>
+      <hr class="rule">
+      <div class="colorrow">Color <span id="colorName">Rose</span></div>
+      <div class="swatches" id="swatches"></div>
+      <h2>Description</h2>
+      <p class="desc">SnapSurface puts the controls you reach for most on one low, sculpted base. Press to talk to your assistant, roll the wheel to move through pages and timelines, and slide to set your screen's brightness, with a small display that shows what changed.</p>
+      <div class="price">SGD 189</div>
+      <button class="btn btn-dark" id="add">Add to basket</button>
+      <button class="btn btn-light" id="compare">Compare</button>
+      <ul class="perks">
+        <li>Free delivery</li>
+        <li>2-year limited hardware warranty</li>
+        <li>Works with Windows and macOS</li>
+      </ul>
+    </aside>
+  </section>
+
+  <section class="tour" id="tour" aria-label="Feature tour">
+    <div class="tour-pin">
+      <div class="tour-copy">
+        <div class="tour-step" data-in="0" data-out="0.22">
+          <span class="num">SnapSurface</span>
+          <h2>Every control,<br>one reach away.</h2>
+          <p>Scroll to see what each one does.</p>
+        </div>
+        <div class="tour-step" data-in="0.25" data-out="0.48">
+          <span class="num">01 · Voice</span>
+          <h2>Press to speak.</h2>
+          <p>One press wakes your voice assistant or starts dictation, without hunting for a shortcut.</p>
+        </div>
+        <div class="tour-step" data-in="0.5" data-out="0.73">
+          <span class="num">02 · Scroll</span>
+          <h2>Roll through anything.</h2>
+          <p>A weighted wheel moves through long documents, timelines and playlists with fine control.</p>
+        </div>
+        <div class="tour-step" data-in="0.75" data-out="1.01">
+          <span class="num">03 · Brightness</span>
+          <h2>Slide to set the light.</h2>
+          <p>Raise or lower your display's brightness in one smooth motion as the day changes.</p>
+        </div>
+      </div>
+      <model-viewer id="tour-mv" alt="SnapSurface feature tour" disable-zoom disable-pan disable-tap interaction-prompt="none"
+        tone-mapping="neutral" shadow-intensity="1.2" exposure="1" field-of-view="30deg"
+        camera-orbit="-30deg 60deg 0.75m" camera-target="0.04m 0.03m 0m" min-camera-orbit="auto auto 0.1m" max-camera-orbit="auto auto 3m"
+        interpolation-decay="70"></model-viewer>
+      <div class="tour-bar"><i id="tour-bar"></i></div>
+    </div>
+  </section>
+
+  <section class="section" id="specs">
+    <h2>Specs &amp; details</h2>
+    <div class="specs">
+      <div class="spec"><span>Controls</span><span>Voice button, scroll wheel, brightness slider</span></div>
+      <div class="spec"><span>Display</span><span>Status screen</span></div>
+      <div class="spec"><span>Connection</span><span>Bluetooth and USB-C</span></div>
+      <div class="spec"><span>Battery</span><span>Rechargeable, USB-C</span></div>
+      <div class="spec"><span>Finishes</span><span>Rose, Copper, Midnight</span></div>
+      <div class="spec"><span>Compatibility</span><span>Windows, macOS</span></div>
+    </div>
+    <p class="sample-note">Sample specifications for this concept.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="section">
+    <span>© 2026 Concept Studio · Prototype for portfolio and presentation use only</span>
+    <span>Not affiliated with or endorsed by Logitech.</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
